@@ -1,0 +1,214 @@
+{
+  "examples": [
+    {
+      "id": "courtyard",
+      "title": "중정형",
+      "plan": {
+        "version": 1,
+        "modules": [
+          {
+            "id": "m01",
+            "x_m": -7.5,
+            "z_m": 0.75,
+            "floor": 0,
+            "rotation_deg": 90
+          },
+          {
+            "id": "m02",
+            "x_m": 0,
+            "z_m": -3.75,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m03",
+            "x_m": 7.5,
+            "z_m": 0.75,
+            "floor": 0,
+            "rotation_deg": 90
+          },
+          {
+            "id": "m04",
+            "x_m": 0,
+            "z_m": 5.25,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m05",
+            "x_m": -7.5,
+            "z_m": 0.75,
+            "floor": 1,
+            "rotation_deg": 90
+          },
+          {
+            "id": "m06",
+            "x_m": 0,
+            "z_m": -3.75,
+            "floor": 1,
+            "rotation_deg": 0
+          }
+        ],
+        "roof": {
+          "style": "flat",
+          "pitch_deg": 4
+        },
+        "facade": {
+          "finish": "ivory",
+          "window_ratio": 0.45
+        },
+        "circulation": {
+          "width_m": 1.5,
+          "entries": [
+            {
+              "module_id": "m01",
+              "side": "south",
+              "position_ratio": 0.5
+            }
+          ]
+        }
+      },
+      "image_url": "/static/assets/spatial/courtyard.png"
+    },
+    {
+      "id": "l_shape",
+      "title": "ㄱ자형",
+      "plan": {
+        "version": 1,
+        "modules": [
+          {
+            "id": "m01",
+            "x_m": -12,
+            "z_m": 0.75,
+            "floor": 0,
+            "rotation_deg": 90
+          },
+          {
+            "id": "m02",
+            "x_m": -4.5,
+            "z_m": -3.75,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m03",
+            "x_m": 7.5,
+            "z_m": -3.75,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m04",
+            "x_m": -12,
+            "z_m": 0.75,
+            "floor": 1,
+            "rotation_deg": 90
+          },
+          {
+            "id": "m05",
+            "x_m": -4.5,
+            "z_m": -3.75,
+            "floor": 1,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m06",
+            "x_m": 7.5,
+            "z_m": -3.75,
+            "floor": 1,
+            "rotation_deg": 0
+          }
+        ],
+        "roof": {
+          "style": "gable",
+          "pitch_deg": 12
+        },
+        "facade": {
+          "finish": "silver",
+          "window_ratio": 0.45
+        },
+        "circulation": {
+          "width_m": 1.5,
+          "entries": [
+            {
+              "module_id": "m01",
+              "side": "south",
+              "position_ratio": 0.5
+            }
+          ]
+        }
+      },
+      "image_url": "/static/assets/spatial/l_shape.png"
+    },
+    {
+      "id": "terrace",
+      "title": "상층 테라스형",
+      "plan": {
+        "version": 1,
+        "modules": [
+          {
+            "id": "m01",
+            "x_m": -6,
+            "z_m": -0.75,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m02",
+            "x_m": 6,
+            "z_m": -0.75,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m03",
+            "x_m": -6,
+            "z_m": 2.25,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m04",
+            "x_m": 6,
+            "z_m": 2.25,
+            "floor": 0,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m05",
+            "x_m": -6,
+            "z_m": -0.75,
+            "floor": 1,
+            "rotation_deg": 0
+          },
+          {
+            "id": "m06",
+            "x_m": 6,
+            "z_m": -0.75,
+            "floor": 1,
+            "rotation_deg": 0
+          }
+        ],
+        "roof": {
+          "style": "folded",
+          "pitch_deg": 8
+        },
+        "facade": {
+          "finish": "graphite",
+          "window_ratio": 0.45
+        },
+        "circulation": {
+          "width_m": 1.5,
+          "entries": [
+            {
+              "module_id": "m01",
+              "side": "south",
+              "position_ratio": 0.5
+            }
+          ]
+        }
+      },
+      "image_url": "/static/assets/spatial/terrace.png"
+    }
+  ]
+}

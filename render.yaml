@@ -1,0 +1,21 @@
+# Docker deployment configuration for the checked source bundle.
+# No disk, database, worker service, preview instance or paid plan is requested.
+previews:
+  generation: "off"
+services:
+  - type: web
+    name: gcl-modular-ai-free
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeployTrigger: "off"
+    healthCheckPath: /health
+    envVars:
+      - key: API_TOKEN
+        generateValue: true
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: MODULAR_DEPLOYMENT_PROFILE
+        value: render-free-candidate

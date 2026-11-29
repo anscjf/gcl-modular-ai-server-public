@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "color_space": "linear-srgb",
+  "scope": {
+    "layer": "skin",
+    "exclude_source_name_contains": ["FinMountRail", "Mullion", "Rail", "Bracket"]
+  },
+  "finishes": {
+    "ivory": {"label": "아이보리 도장", "base_color_linear": [0.79, 0.78, 0.73], "roughness": 0.4, "metalness": 0.12},
+    "silver": {"label": "실버 금속", "base_color_linear": [0.59, 0.64, 0.69], "roughness": 0.29, "metalness": 0.8},
+    "graphite": {"label": "흑연색 도장", "base_color_linear": [0.09, 0.12, 0.15], "roughness": 0.36, "metalness": 0.48}
+  },
+  "notice": "시각 검토용 재질 가정. 두 렌더 엔진의 조명·톤 매핑 차이로 픽셀 색상은 달라질 수 있음."
+}

@@ -1,0 +1,11 @@
+.env
+.env.*
+**/runtime.json
+data/
+logs/
+__pycache__/
+*.pyc
+.runtime/
+.venv/
+resources/ai/surrogate.joblib
+*.log

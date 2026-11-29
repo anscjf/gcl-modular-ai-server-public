@@ -1,0 +1,46 @@
+{
+  "version": "hourly-screening-v3",
+  "algorithm": "ExtraTreesRegressor",
+  "seed": 42,
+  "samples": 3200,
+  "train_samples": 2560,
+  "test_samples": 640,
+  "features": [
+    "layout",
+    "azimuth_deg",
+    "projection_m",
+    "drop_m",
+    "erv_efficiency",
+    "occupants_per_classroom",
+    "wall_u",
+    "window_shgc",
+    "obstruction_altitude_deg"
+  ],
+  "targets": [
+    "annual_hvac_kwh",
+    "peak_cooling_kw",
+    "summer_shade_pct",
+    "winter_admission_pct",
+    "shade_area_proxy_m2"
+  ],
+  "mae": [
+    195.6912162217082,
+    0.42582583769972154,
+    1.199307185226446,
+    2.2699203682343763,
+    0.12028452129881761
+  ],
+  "r2": [
+    0.9979796063064391,
+    0.9988435055987931,
+    0.9902252139811156,
+    0.975879378707776,
+    0.9998460143193754
+  ],
+  "data_origin": "대전 TMY 8760시간 + 단일존 정상상태 열수지 합성 데이터",
+  "energyplus": false,
+  "field_calibrated": false,
+  "weather_sha256": "f4a40425776a700d26b759c8f59e3730471ea2863712a0e2f1480a2fb3b8c671",
+  "weather_source": "https://climate.onebuilding.org/WMO_Region_2_Asia/KOR_South_Korea/TJ_Daejeon/KOR_TJ_Daejeon.WS.471330_TMYx.2009-2023.zip",
+  "seconds": 8.62
+}

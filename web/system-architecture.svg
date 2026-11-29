@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc"><title id="title">시스템 구성도</title><desc id="desc">FastAPI 로컬 서버, 실제 GIS·AI·Blender·FEM·CFD 엔진과 SQLite·파일 저장. 확장 인프라 및 클라우드 배포 미완료 구분.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2563AA"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<g transform="translate(64 25)" aria-label="GCL modular AI"><path fill="#202832" transform="translate(1.0000 29) scale(0.0122070 -0.0122070)" d="M763 1234Q645 1234 554.0 1174.5Q463 1115 411.0 1000.5Q359 886 359 725Q359 563 410.0 448.0Q461 333 553.5 273.5Q646 214 769 214Q879 214 960.5 256.5Q1042 299 1086.0 378.5Q1130 458 1130 562L1189 553H795V758H1382V584Q1382 402 1303.5 265.0Q1225 128 1086.0 54.0Q947 -20 768 -20Q569 -20 417.5 70.5Q266 161 182.0 329.0Q98 497 98 723Q98 952 184.0 1120.0Q270 1288 420.0 1378.0Q570 1468 759 1468Q918 1468 1049.0 1407.0Q1180 1346 1264.5 1237.0Q1349 1128 1371 986H1105Q1082 1064 1034.0 1119.5Q986 1175 918.0 1204.5Q850 1234 763 1234Z"/><path fill="#202832" transform="translate(19.1152 29) scale(0.0122070 -0.0122070)" d="M764 1234Q645 1234 553.5 1174.5Q462 1115 410.5 1000.0Q359 885 359 724Q359 561 410.5 446.5Q462 332 553.5 273.0Q645 214 763 214Q850 214 922.0 245.5Q994 277 1043.5 337.0Q1093 397 1110 480L1373 479Q1353 340 1272.0 226.0Q1191 112 1059.0 46.0Q927 -20 760 -20Q569 -20 418.5 69.5Q268 159 183.0 327.5Q98 496 98 724Q98 954 184.0 1122.0Q270 1290 419.5 1379.0Q569 1468 760 1468Q920 1468 1051.5 1407.5Q1183 1347 1266.5 1232.5Q1350 1118 1373 960H1110Q1096 1045 1047.5 1107.0Q999 1169 925.5 1201.5Q852 1234 764 1234Z"/><path fill="#202832" transform="translate(36.9619 29) scale(0.0122070 -0.0122070)" d="M135 1448H395V219H1035V0H135Z"/><path transform="translate(59.4995 3)" d="M3 23V5h9v18M16 23V5h9v18M3 14h9M16 14h9" fill="none" stroke="#315ee8" stroke-width="2.8"/><path fill="#202832" transform="translate(96.4995 29) scale(0.0122070 -0.0122070)" d="M124 1086H367V902H379Q415 996 492.5 1048.0Q570 1100 679 1100Q751 1100 810.0 1076.5Q869 1053 910.0 1009.0Q951 965 972 902H983Q1008 963 1055.0 1007.5Q1102 1052 1167.5 1076.0Q1233 1100 1310 1100Q1411 1100 1487.5 1057.5Q1564 1015 1606.5 931.5Q1649 848 1649 728V0H1394V690Q1394 787 1342.0 836.5Q1290 886 1207 886Q1146 886 1101.5 859.5Q1057 833 1033.5 787.0Q1010 741 1010 679V0H761V701Q761 756 738.0 798.5Q715 841 674.0 863.5Q633 886 579 886Q524 886 478.0 858.0Q432 830 405.0 779.0Q378 728 378 661V0H124Z"/><path fill="#202832" transform="translate(118.1060 29) scale(0.0122070 -0.0122070)" d="M76 539Q76 707 140.0 833.5Q204 960 322.5 1030.0Q441 1100 597 1100Q754 1100 872.0 1030.0Q990 960 1053.0 833.5Q1116 707 1116 539Q1116 373 1053.0 246.0Q990 119 872.0 49.0Q754 -21 597 -21Q441 -21 322.5 49.0Q204 119 140.0 246.0Q76 373 76 539ZM858 540Q858 642 829.0 723.0Q800 804 741.5 851.5Q683 899 599 899Q513 899 453.0 851.5Q393 804 363.0 723.0Q333 642 333 540Q333 438 363.0 357.5Q393 277 453.0 229.5Q513 182 599 182Q683 182 741.5 229.5Q800 277 829.0 358.0Q858 439 858 540Z"/><path fill="#202832" transform="translate(132.6689 29) scale(0.0122070 -0.0122070)" d="M78 542Q78 718 137.0 844.5Q196 971 298.0 1035.5Q400 1100 527 1100Q617 1100 679.0 1070.5Q741 1041 775.0 1001.0Q809 961 838 907H847V1448H1103V0H853V171H838Q808 117 773.5 78.5Q739 40 677.0 10.5Q615 -19 527 -19Q399 -19 297.0 47.5Q195 114 136.5 241.0Q78 368 78 542ZM855 544Q855 650 825.0 728.0Q795 806 737.0 848.5Q679 891 596 891Q514 891 456.0 847.5Q398 804 368.0 725.0Q338 646 338 544Q338 440 368.0 360.5Q398 281 456.0 235.5Q514 190 596 190Q678 190 736.0 234.0Q794 278 824.5 358.5Q855 439 855 544Z"/><path fill="#202832" transform="translate(147.7812 29) scale(0.0122070 -0.0122070)" d="M816 1086H1069V0H824V192H812Q772 98 688.5 42.0Q605 -14 485 -14Q378 -14 296.5 34.5Q215 83 169.5 175.0Q124 267 124 395V1086H378V434Q378 366 403.5 315.0Q429 264 476.0 236.5Q523 209 583 209Q643 209 696.5 237.5Q750 266 783.0 322.5Q816 379 816 457Z"/><path fill="#202832" transform="translate(162.3320 29) scale(0.0122070 -0.0122070)" d="M378 0H124V1448H378Z"/><path fill="#202832" transform="translate(168.4355 29) scale(0.0122070 -0.0122070)" d="M617 472 516 464Q422 456 370.0 417.0Q318 378 318 308Q318 263 341.0 231.5Q364 200 406.5 183.0Q449 166 502 166Q578 166 635.5 196.5Q693 227 724.5 278.0Q756 329 756 390L754 737Q754 791 732.0 829.0Q710 867 665.5 886.0Q621 905 557 905Q475 905 422.5 871.0Q370 837 355 777H107Q118 870 175.5 943.5Q233 1017 332.5 1058.5Q432 1100 564 1100Q680 1100 779.0 1065.0Q878 1030 943.0 946.5Q1008 863 1008 727V0H764V150H756Q731 101 688.5 63.0Q646 25 582.0 1.5Q518 -22 436 -22Q331 -22 249.0 16.0Q167 54 119.5 128.0Q72 202 72 305Q72 475 185.0 549.5Q298 624 477 635Q503 638 664 645L768 649L770 481Q736 480 617 472Z"/><path fill="#202832" transform="translate(182.1807 29) scale(0.0122070 -0.0122070)" d="M124 1086H370V905H382Q411 999 483.0 1050.5Q555 1102 649 1102Q697 1102 742 1095V860Q726 867 690.0 871.0Q654 875 623 875Q554 875 498.0 845.0Q442 815 410.0 761.5Q378 708 378 639V0H124Z"/><path fill="#315ee8" transform="translate(195.5923 16) scale(0.0063477 -0.0063477)" d="M40 0 550 1448H871L1381 0H1103L716 1152H704L317 0ZM1091 568V359H328V568Z"/><path fill="#315ee8" transform="translate(204.6123 16) scale(0.0063477 -0.0063477)" d="M395 0H135V1448H395Z"/></g>
+<text x="1290" y="54" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="17" font-weight="400" fill="#596D83">SYSTEM ARCHITECTURE</text>
+<path d="M64 78 L1536 78" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="64" y="144" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="45" font-weight="700" fill="#152C49">현재 실행 구성과 확장 경계</text>
+<text x="64" y="184" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="22" font-weight="400" fill="#596D83">웹 작업공간 → 로컬 API·수치 엔진 → 편집 파일·보고서</text>
+<rect x="64" y="224" width="1472" height="88" fill="#F2F6FC" stroke="none" stroke-width="1.5"/>
+<text x="88" y="265" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="28" font-weight="700" fill="#152C49">웹 작업공간</text>
+<text x="369" y="263" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="25" font-weight="400" fill="#152C49">지도·GLB 편집·AI 대화·PBR 렌더·해석 결과·PDF</text>
+<text x="369" y="292" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">Three.js / 브라우저 입력·스냅샷 / 조건 변경 시 재검토</text>
+<path d="M800 315 L800 350" fill="none" stroke="#2563AA" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="64" y="364" width="1472" height="78" fill="#152C49" stroke="#152C49" stroke-width="1.5"/>
+<text x="90" y="414" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="30" font-weight="700" fill="white">FastAPI</text>
+<text x="367" y="411" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="24" font-weight="400" fill="white">요청 검증 · 데모/실제 모드 · 작업 ID · 결과·설계 조건 일치 검사</text>
+<path d="M237 443 L237 482" fill="none" stroke="#2563AA" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M616 443 L616 482" fill="none" stroke="#2563AA" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M995 443 L995 482" fill="none" stroke="#2563AA" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1370 443 L1370 482" fill="none" stroke="#2563AA" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="64" y="494" width="338" height="223" fill="white" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="82" y="536" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="26" font-weight="700" fill="#152C49">GIS·대상지</text>
+<text x="82" y="571" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#2563AA">미터 좌표·경계·회전 배치</text>
+<text x="82" y="616" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">ERA5 월별 기상 통계</text>
+<text x="82" y="647" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">OSM 주변 등록 객체</text>
+<text x="82" y="678" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">위치별 캐시·누락 상태</text>
+<rect x="442" y="494" width="338" height="223" fill="white" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="460" y="536" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="26" font-weight="700" fill="#152C49">AI·근거 검토</text>
+<text x="460" y="571" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#2563AA">문서·웹 자료 후보 추출</text>
+<text x="460" y="616" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">독립 원문·인용·단위 대조</text>
+<text x="460" y="647" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">제약조건·시간별 수치 비교</text>
+<text x="460" y="678" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">담당자 선택·반영</text>
+<rect x="820" y="494" width="338" height="223" fill="white" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="838" y="536" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="26" font-weight="700" fill="#152C49">모델·렌더</text>
+<text x="838" y="571" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#2563AA">Three.js / Blender</text>
+<text x="838" y="616" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">GLB 파라미터·PBR 표현</text>
+<text x="838" y="647" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">로컬 Blender 작업·리비전</text>
+<text x="838" y="678" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">BLEND·GLB·도면·수량</text>
+<rect x="1198" y="494" width="338" height="223" fill="white" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="1216" y="536" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="26" font-weight="700" fill="#152C49">수치 해석·보고</text>
+<text x="1216" y="571" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#2563AA">PyNite / 2D CFD</text>
+<text x="1216" y="616" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">선형 골조·저 Re 유동</text>
+<text x="1216" y="647" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">환경 조건·가정 단가</text>
+<text x="1216" y="678" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">서버 재계산·개별/종합 PDF</text>
+<path d="M237 718 L237 747" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M616 718 L616 747" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M995 718 L995 747" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M1370 718 L1370 747" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M237 747 L1370 747" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+<path d="M299 747 L299 777" fill="none" stroke="#2563AA" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M800 747 L800 777" fill="none" stroke="#2563AA" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M1301 747 L1301 777" fill="none" stroke="#2563AA" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="64" y="790" width="470" height="112" fill="#F2F6FC" stroke="none" stroke-width="1.5"/>
+<text x="82" y="828" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="25" font-weight="700" fill="#152C49">SQLite</text>
+<text x="82" y="860" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#596D83">프로젝트·작업·운영 기록</text>
+<text x="82" y="888" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">GIS·공개 API 캐시</text>
+<rect x="565" y="790" width="470" height="112" fill="#F2F6FC" stroke="none" stroke-width="1.5"/>
+<text x="583" y="828" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="25" font-weight="700" fill="#152C49">로컬 파일 저장</text>
+<text x="583" y="860" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#596D83">설계 JSON·자료·해석 결과</text>
+<text x="583" y="888" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">BLEND·GLB·도면·PDF</text>
+<rect x="1066" y="790" width="470" height="112" fill="#F2F6FC" stroke="none" stroke-width="1.5"/>
+<text x="1084" y="828" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="25" font-weight="700" fill="#152C49">로컬 작업 실행</text>
+<text x="1084" y="860" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#596D83">제한된 ThreadPool / 해석 동시 수</text>
+<text x="1084" y="888" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">Blender 프로세스·파일 작업 큐</text>
+<text x="64" y="948" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="21" font-weight="700" fill="#2563AA">외부 공급자</text>
+<text x="245" y="948" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="21" font-weight="400" fill="#152C49">OSM 타일·Photon·Open-Meteo·Overpass / 실제 AI 선택 시 Anthropic API</text>
+<text x="245" y="978" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="19" font-weight="400" fill="#596D83">공개 API 약관·캐시 적용. Open-Meteo 무료는 비상업용. 데모는 유료 LLM 0회.</text>
+<rect x="64" y="1013" width="1472" height="120" fill="white" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="88" y="1052" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="24" font-weight="700" fill="#152C49">선택 확장 · 운영 미완료</text>
+<text x="88" y="1091" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="21" font-weight="400" fill="#596D83">Celery·Redis: 어댑터 / PostGIS·TimescaleDB: 확장 설계</text>
+<text x="870" y="1091" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="20" font-weight="400" fill="#596D83">Firebase: 정적 설정 / 클라우드 API·워커 배포 미완료</text>
+<text x="64" y="1160" font-family="Malgun Gothic,Noto Sans KR,sans-serif" font-size="18" font-weight="400" fill="#596D83">실선: 현재 로컬 실행 구성 / 점선: 기본 운영에 미적용된 확장 구성</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "target": "resources/ai/surrogate.joblib",
+      "bytes": 100587803,
+      "sha256": "035ffe5c18be01c3d7b7b23b820b9959a086be8daafc05b4a921e59c489bb326",
+      "parts": [
+        {
+          "path": "surrogate-0000.part",
+          "bytes": 40000000,
+          "sha256": "7f22ec0a478f0332cbcb1b7198e0e2d09cdfc6f0178113a3d62f7923134ed9a7"
+        },
+        {
+          "path": "surrogate-0001.part",
+          "bytes": 40000000,
+          "sha256": "7fd707311af1f3f4171aa2fcc347e2e4eceeedc553cc1881d9f45cbd976c974f"
+        },
+        {
+          "path": "surrogate-0002.part",
+          "bytes": 20587803,
+          "sha256": "417b6ae40a57ac5dffb6275a5476a557eadeb00251aec81ebadbff5d0451dcd0"
+        }
+      ]
+    }
+  ]
+}
